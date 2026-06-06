@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крістіна Венгер | Продюсер & Фотограф</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .snap-section { scroll-snap-align: start; }
+        .scroll-container { scroll-snap-type: y mandatory; overflow-y: scroll; height: 100vh; }
+    </style>
+</head>
+<body class="bg-white text-black overflow-hidden">
+
+    <div class="scroll-container">
+        
+        <!-- Hero Section -->
+        <section class="snap-section h-screen flex flex-col justify-center px-12 md:px-24">
+            <h1 class="text-6xl md:text-9xl font-light tracking-tighter uppercase mb-8">Крістіна<br>Венгер</h1>
+            <p class="text-xl md:text-2xl font-light text-gray-500 max-w-lg">Фотограф | Продюсер зйомок | Креативний візіонер</p>
+            <p class="mt-8 text-sm uppercase tracking-widest">Понад 4 роки у fashion-індустрії</p>
+        </section>
+
+        <!-- About Section -->
+        <section class="snap-section h-screen flex flex-col justify-center px-12 md:px-24 bg-black text-white">
+            <h2 class="text-4xl md:text-6xl font-light mb-12">Сенси замість<br>пустої естетики</h2>
+            <p class="max-w-2xl text-lg md:text-xl font-light leading-relaxed text-gray-400">
+                Мій досвід на «бекенді» fashion-брендів у PR та маркетингу дозволяє створювати візуал, що не просто гарний, а працює на бізнес-цілі. Я транслюю ДНК бренду через кадр.
+            </p>
+        </section>
+
+        <!-- Services Section -->
+        <section class="snap-section h-screen flex flex-col justify-center px-12 md:px-24">
+            <h2 class="text-4xl font-light mb-12 uppercase tracking-tighter">Послуги</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="border-t pt-6">
+                    <h3 class="text-xl font-medium mb-2">Продюсування</h3>
+                    <p class="text-sm text-gray-600">Цикл «під ключ»: від ідеї та збору команди до логістики.</p>
+                    <p class="mt-4 font-semibold">5 000 грн</p>
+                </div>
+                <div class="border-t pt-6">
+                    <h3 class="text-xl font-medium mb-2">Фотографія</h3>
+                    <p class="text-sm text-gray-600">Стріт або студія. Контент для соцмереж та лукбуків.</p>
+                    <p class="mt-4 font-semibold">3 000 грн / год</p>
+                </div>
+                <div class="border-t pt-6">
+                    <h3 class="text-xl font-medium mb-2">Backstage</h3>
+                    <p class="text-sm text-gray-600">Комерційний репортаж з вашого майданчика.</p>
+                    <p class="mt-4 font-semibold">1 600 грн / год</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Preview Section -->
+        <section class="snap-section h-screen flex flex-col justify-center px-12 md:px-24 bg-gray-50">
+            <h2 class="text-4xl font-light mb-12 uppercase tracking-tighter">Портфоліо</h2>
+            <div class="flex gap-4 overflow-x-auto pb-4">
+                <div class="min-w-[250px] h-[350px] bg-gray-300 flex items-center justify-center">Campaign 01</div>
+                <div class="min-w-[250px] h-[350px] bg-gray-300 flex items-center justify-center">Interview Series</div>
+                <div class="min-w-[250px] h-[350px] bg-gray-300 flex items-center justify-center">Studio Work</div>
+                <div class="min-w-[250px] h-[350px] bg-gray-300 flex items-center justify-center">Backstage</div>
+            </div>
+        </section>
+
+        <!-- Contacts Section -->
+        <section class="snap-section h-screen flex flex-col justify-center px-12 md:px-24 bg-black text-white">
+            <h2 class="text-5xl md:text-8xl font-light mb-16 tracking-tighter">Обговоримо?</h2>
+            <div class="flex flex-col gap-6 text-2xl">
+                <a href="https://t.me/echo_blue" class="hover:text-gray-400 transition-colors">Telegram: @echo_blue</a>
+                <a href="#" class="hover:text-gray-400 transition-colors">Instagram: @echo_blue</a>
+                <a href="mailto:hello@example.com" class="hover:text-gray-400 transition-colors">Email: hello@example.com</a>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Simple script to handle scroll snapping behavior if needed
+        console.log("Portfolio loaded for Kristina Wenger");
+    </script>
+</body>
+</html>
